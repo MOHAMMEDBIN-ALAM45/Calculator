@@ -1,0 +1,228 @@
+@import "tailwindcss";
+
+.calculator {
+  width: 310px;
+  margin: 100px auto;
+  background-color: #1E2128;
+  border-radius: 70px;
+  padding: 70px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.display {
+  background-color: #22252D;
+  padding: 20px;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.equation {
+  min-height: 10px;
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+.current-value {
+  font-size: 36px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat (4, 1fr);
+  grid-template-areas: "clear sign percent divide"
+    "seven eight nine multiply"
+    "four five six subtract"
+    "one two three add"
+    "zero zero decimal equals";
+  gap: 20px;
+}
+
+.btn:nth-child(1) {
+  grid-area: clear;
+}
+
+.btn:nth-child(2) {
+  grid-area: positive-negative;
+}
+
+.btn:nth-child(2) {
+  grid-area: percent;
+}
+
+/* AC */
+.btn:nth-child(3) {
+  grid-area: divide;
+}
+
+/* ÷ */
+.btn:nth-child(4) {
+  grid-area: seven;
+}
+
+/* 7 */
+.btn:nth-child(5) {
+  grid-area: eight;
+}
+
+/* 8 */
+.btn:nth-child(6) {
+  grid-area: nine;
+}
+
+/* 9 */
+.btn:nth-child(7) {
+  grid-area: multiply;
+}
+
+/* × */
+.btn:nth-child(8) {
+  grid-area: four;
+}
+
+/* 4 */
+.btn:nth-child(9) {
+  grid-area: five;
+}
+
+/* 5 */
+.btn:nth-child(10) {
+  grid-area: six;
+}
+
+/* 6 */
+.btn:nth-child(11) {
+  grid-area: minus;
+}
+
+/* - */
+.btn:nth-child(12) {
+  grid-area: one;
+}
+
+/* 1 */
+.btn:nth-child(13) {
+  grid-area: two;
+}
+
+/* 2 */
+.btn:nth-child(14) {
+  grid-area: three;
+}
+
+/* 3 */
+.btn:nth-child(15) {
+  grid-area: plus;
+}
+
+/* + */
+.btn:nth-child(16) {
+  grid-area: zero;
+}
+
+/* 0 */
+.btn:nth-child(17) {
+  grid-area: decimal;
+}
+
+/* . */
+.btn:nth-child(18) {
+  grid-area: equals;
+}
+
+/* = */
+
+.btn {
+  background-color: #292D36;
+  border: none;
+  padding: 20px;
+  font-size: 24px;
+  color: #22252D;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn:nth-child(1) {
+  grid-area: clear;
+}
+
+.btn:nth-child(2) {
+  grid-area: divide;
+}
+
+.btn:nth-child(3) {
+  grid-area: multiply;
+}
+
+.btn:nth-child(4) {
+  grid-area: seven;
+}
+
+.btn:nth-child(5) {
+  grid-area: eight;
+}
+
+.btn:nth-child(6) {
+  grid-area: nine;
+}
+
+.btn:nth-child(7) {
+  grid-area: subtract;
+}
+
+.btn:nth-child(8) {
+  grid-area: four;
+}
+
+.btn:nth-child(9) {
+  grid-area: five;
+}
+
+.btn:nth-child(10) {
+  grid-area: six;
+}
+
+.btn:nth-child(11) {
+  grid-area: add;
+}
+
+.btn:nth-child(12) {
+  grid-area: one;
+}
+
+.btn:nth-child(13) {
+  grid-area: two;
+}
+
+.btn:nth-child(14) {
+  grid-area: three;
+}
+
+.btn:hover {
+  background-color: azure;
+}
+
+.operator {
+  background-color: #FF9500;
+  color: white;
+}
+
+.operator:hover {
+  background-color: #e68600;
+}
+
+.clear {
+  background-color: #FF3B30;
+  color: white;
+}
+
+.clear:hover {
+  background-color: #e03228;
+}
+
+.zero {
+  grid-column: span 2;
+}

@@ -1,0 +1,233 @@
+body {
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+  min-height: 100vh;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.calculator {
+  width: 320px;
+  margin: 50px auto;
+  background-color: #682121;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+}
+
+.display {
+  background-color: #fafafa;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  text-align: right;
+  overflow-wrap: break-word;
+}
+
+.equation {
+  font-size: 14px;
+  color: #666;
+  min-height: 25px;
+  margin-bottom: 10px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.current-value {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "clear positive-negative percent divide"
+    "nine eight seven multiply"
+    "six five four subtract"
+    "three two one add"
+    "zero zero decimal equals";
+  gap: 10px;
+}
+
+.btn:nth-child(1) {
+  grid-area: clear;
+}
+
+/* AC */
+.btn:nth-child(2) {
+  grid-area: positive-negative;
+}
+
+/* +/- */
+.btn:nth-child(3) {
+  grid-area: percent;
+}
+
+/* % */
+.btn:nth-child(4) {
+  grid-area: divide;
+}
+
+/* ÷ */
+.btn:nth-child(5) {
+  grid-area: nine;
+}
+
+/* 9 */
+.btn:nth-child(6) {
+  grid-area: eight;
+}
+
+/* 8 */
+.btn:nth-child(7) {
+  grid-area: seven;
+}
+
+/* 7 */
+.btn:nth-child(8) {
+  grid-area: multiply;
+}
+
+/* × */
+.btn:nth-child(9) {
+  grid-area: six;
+}
+
+/* 6 */
+.btn:nth-child(10) {
+  grid-area: five;
+}
+
+/* 5 */
+.btn:nth-child(11) {
+  grid-area: four;
+}
+
+/* 4 */
+.btn:nth-child(12) {
+  grid-area: subtract;
+}
+
+/* - */
+.btn:nth-child(13) {
+  grid-area: three;
+}
+
+/* 3 */
+.btn:nth-child(14) {
+  grid-area: two;
+}
+
+/* 2 */
+.btn:nth-child(15) {
+  grid-area: one;
+}
+
+/* 1 */
+.btn:nth-child(16) {
+  grid-area: add;
+}
+
+/* + */
+.btn:nth-child(17) {
+  grid-area: zero;
+}
+
+/* 0 (spans 2 columns) */
+.btn:nth-child(18) {
+  grid-area: decimal;
+}
+
+/* . */
+.btn:nth-child(19) {
+  grid-area: equals;
+}
+
+.btn {
+  padding: 20px;
+  font-size: 20px;
+  border: none;
+  background-color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #e0e0e0;
+}
+
+.operator {
+  background-color: #ff9500;
+  color: white;
+}
+
+.operator:hover {
+  background-color: #e68600;
+}
+
+.clear {
+  background-color: #ff3b30;
+  color: white;
+}
+
+.clear:hover {
+  background-color: #e6352b;
+}
+
+/* .zero {
+  grid-column: span 2/3;
+} */
+
+/* Responsive design */
+@media (max-width: 360px) {
+  .calculator {
+    width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .btn {
+    padding: 15px;
+    font-size: 18px;
+  }
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
